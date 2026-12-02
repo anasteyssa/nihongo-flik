@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" rx="110" fill="#f7f4ed"/><circle cx="256" cy="256" r="185" fill="none" stroke="#a34b51" stroke-width="12"/><text x="256" y="352" font-family="sans-serif" font-size="270" text-anchor="middle" fill="#a34b51">あ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#232a72"/><stop offset=".38" stop-color="#6253ae"/><stop offset=".75" stop-color="#e58ab4"/><stop offset="1" stop-color="#ffcbab"/></linearGradient>
+<radialGradient id="glow" cx=".74" cy=".82" r=".55"><stop stop-color="#ffd7aa" stop-opacity=".72"/><stop offset="1" stop-color="#ffd7aa" stop-opacity="0"/></radialGradient>
+<linearGradient id="mount" x2="1" y2="1"><stop stop-color="#9eacd1"/><stop offset="1" stop-color="#495a9c"/></linearGradient>
+<linearGradient id="lantern" x2="1" y2="1"><stop stop-color="#fffad0"/><stop offset=".6" stop-color="#ffc479"/><stop offset="1" stop-color="#ec8c57"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#sky)"/><rect width="512" height="512" fill="url(#glow)"/>
+<path d="M0 373Q90 337 186 357Q278 323 390 358Q462 331 512 346V512H0Z" fill="#8c6aa8" opacity=".46"/>
+<path d="M100 469 292 230 474 469Z" fill="url(#mount)"/>
+<path d="M217 325 292 230 369 326 343 311 327 323 311 286 296 309 277 281 254 317 238 306Z" fill="#fff6f8"/>
+<path d="M0 446Q116 421 225 450Q362 412 512 441V512H0Z" fill="#65476f" opacity=".4"/>
+<path d="M0 472Q172 454 288 471Q390 459 512 469V512H0Z" fill="#423958" opacity=".6"/>
+<path d="M369 277Q437 258 508 291L512 321Q431 300 363 307Z" fill="#241e42" stroke="#e39b89" stroke-width="7"/>
+<path d="M374 296Q430 288 512 317" fill="none" stroke="#af596c" stroke-width="8"/>
+<rect x="418" y="323" width="69" height="134" rx="6" fill="#33233d"/><rect x="426" y="331" width="51" height="118" fill="url(#lantern)"/>
+<path d="M451 332V450M427 391H478" stroke="#8b4a51" stroke-width="8"/>
+<path d="M410 320H494M420 455H486" stroke="#33233d" stroke-width="13" stroke-linecap="round"/>
+<path d="M120 459Q59 459 61 411Q62 380 95 390Q78 414 101 425Q117 437 134 417" stroke="#201d30" stroke-width="19" fill="none" stroke-linecap="round"/>
+<ellipse cx="175" cy="416" rx="62" ry="83" fill="#1d1c30"/>
+<path d="M144 364Q127 350 131 326L141 299L163 319Q184 310 199 319L224 300L228 335Q231 372 205 383Q166 398 144 364Z" fill="#201d30"/>
+<path d="M137 326L143 310L158 325M210 326L223 308L221 335" fill="#43304e"/>
+<path d="M196 352Q202 347 208 352" stroke="#e2b18e" fill="none" stroke-width="3"/>
+<path d="M133 494Q186 483 231 493" fill="none" stroke="#201d30" stroke-width="19" stroke-linecap="round"/>
+<path d="M-13 4Q95 62 189 57Q224 45 250 24M95 61Q93 103 141 126M125 45Q143 9 185 0M60 34Q33 85-9 93" fill="none" stroke="#332b4c" stroke-width="13" stroke-linecap="round"/>
+<path d="M-13 4Q95 62 189 57Q224 45 250 24M95 61Q93 103 141 126M125 45Q143 9 185 0M60 34Q33 85-9 93" fill="none" stroke="#5d3b58" stroke-width="5" stroke-linecap="round"/>
+<defs><g id="petal" fill="#f8bad5" stroke="#e78fba" stroke-width="2"><ellipse cy="-16" rx="12" ry="20"/><ellipse cy="-16" rx="12" ry="20" transform="rotate(72)"/><ellipse cy="-16" rx="12" ry="20" transform="rotate(144)"/><ellipse cy="-16" rx="12" ry="20" transform="rotate(216)"/><ellipse cy="-16" rx="12" ry="20" transform="rotate(288)"/><circle r="9" fill="#ffe5b7" stroke="none"/></g></defs>
+<use href="#petal" x="32" y="65"/><use href="#petal" x="106" y="57"/><use href="#petal" transform="translate(176 58) scale(.72)"/><use href="#petal" transform="translate(126 125) scale(.78)"/><use href="#petal" transform="translate(220 35) scale(.65)"/>
+<g fill="#f8bedb" opacity=".85"><ellipse cx="263" cy="115" rx="5" ry="10" transform="rotate(34 263 115)"/><ellipse cx="69" cy="186" rx="5" ry="9" transform="rotate(-40 69 186)"/><ellipse cx="279" cy="79" rx="5" ry="9" transform="rotate(-40 279 79)"/></g>
+<text x="323" y="230" font-family="Noto Sans CJK JP,sans-serif" font-size="189" font-weight="700" text-anchor="middle" fill="#302c67" opacity=".38">あ</text>
+<text x="319" y="224" font-family="Noto Sans CJK JP,sans-serif" font-size="189" font-weight="700" text-anchor="middle" fill="#fffaf2" stroke="#fffaf2" stroke-width="1">あ</text>
+</svg>
