@@ -1,4 +1,4 @@
-const CACHE='nihongo-flik-pwa-v5';
+const CACHE='nihongo-flik-pwa-v6';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./illustrations.js','./lessons.js','./updater.js','./version.json','./apple-touch-icon.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(async cache=>{await cache.addAll(ASSETS);await self.skipWaiting()}))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
