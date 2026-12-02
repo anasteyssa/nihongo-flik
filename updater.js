@@ -1,7 +1,7 @@
 /* Nihongo with Flik — PWA update manager. Build v6. */
 (function(){
   "use strict";
-  const VERSION="20261202-v6";
+  const VERSION="20261202-v7";
   const STATUS=document.getElementById("updateStatus");
   const BTN=document.getElementById("updateButton");
   let busy=false, lastChecked=0;
