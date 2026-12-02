@@ -1,5 +1,5 @@
 {
-  "build": "20261202-v5",
+  "build": "20261202-v6",
   "updated": "2026-12-02",
-  "note": "Improved update behavior for installed iPhone app"
+  "note": "Release 1.5: iPhone automatic update verification"
 }
