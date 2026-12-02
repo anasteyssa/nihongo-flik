@@ -1,5 +1,5 @@
 {
-  "build": "20261202-v6",
+  "build": "20261202-v7",
   "updated": "2026-12-02",
-  "note": "Release 1.5: iPhone automatic update verification"
+  "note": "Release 1.6: verify automatic PWA updates on iPhone"
 }
